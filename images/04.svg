@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720" role="img" aria-label="20B5<0;0 Antigua">
+  <defs>
+    <linearGradient id="bg" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#d4a96a"/>
+      <stop offset="100%" stop-color="#7a5230"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <ellipse cx="300" cy="500" rx="200" ry="80" fill="rgba(0,0,0,0.12)"/>
+  <ellipse cx="300" cy="320" rx="100" ry="140" fill="rgba(255,255,255,0.08)"/>
+</svg>

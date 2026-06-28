@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720" role="img" aria-label=" C0=40 Red Bourbon">
+  <defs>
+    <linearGradient id="bg" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#b8845c"/>
+      <stop offset="100%" stop-color="#6d4530"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <ellipse cx="250" cy="340" rx="55" ry="80" fill="rgba(0,0,0,0.1)" transform="rotate(-15 250 340)"/>
+  <ellipse cx="350" cy="380" rx="55" ry="80" fill="rgba(0,0,0,0.08)" transform="rotate(15 350 380)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720" role="img" aria-label="0=0<0 Geisha">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8d5b5"/>
+      <stop offset="40%" stop-color="#b8956a"/>
+      <stop offset="100%" stop-color="#6b4a30"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <path d="M300 180 Q380 300 300 420 Q220 300 300 180" fill="rgba(255,255,255,0.12)"/>
+  <ellipse cx="300" cy="520" rx="120" ry="40" fill="rgba(0,0,0,0.1)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720" role="img" aria-label="-D8>?8O Yirgacheffe">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#c4a574"/>
+      <stop offset="100%" stop-color="#6b4c2a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.15)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <rect width="600" height="720" fill="url(#glow)"/>
+  <ellipse cx="300" cy="340" rx="90" ry="130" fill="rgba(0,0,0,0.12)"/>
+  <ellipse cx="260" cy="300" rx="35" ry="55" fill="rgba(255,255,255,0.08)" transform="rotate(-25 260 300)"/>
+  <ellipse cx="340" cy="380" rx="35" ry="55" fill="rgba(255,255,255,0.06)" transform="rotate(20 340 380)"/>
+</svg>
